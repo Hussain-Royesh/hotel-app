@@ -1,0 +1,29 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-hotelapp-dev-4d337-authRole",
+      "UnauthRoleArn": "arn:aws:iam::423407675142:role/amplify-hotelapp-dev-4d337-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::423407675142:role/amplify-hotelapp-dev-4d337-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-hotelapp-dev-4d337-deployment",
+      "UnauthRoleName": "amplify-hotelapp-dev-4d337-unauthRole",
+      "StackName": "amplify-hotelapp-dev-4d337",
+      "StackId": "arn:aws:cloudformation:us-east-1:423407675142:stack/amplify-hotelapp-dev-4d337/b4da02d0-a911-11f0-b5c7-0e05f9c51c01",
+      "AmplifyAppId": "d1vtaotk97mo6a"
+    },
+    "categories": {
+      "hosting": {
+        "amplifyhosting": {
+          "appId": "d1vtaotk97mo6a",
+          "type": "manual"
+        }
+      },
+      "auth": {
+        "hotelapp05ba9ce9": {}
+      },
+      "api": {
+        "hotelapp": {}
+      }
+    }
+  }
+}
